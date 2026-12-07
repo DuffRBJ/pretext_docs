@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-sequences">
+  <title>Sequences</title>
+
+  <!-- Source: Exam 2, #9 -->
+  <exercise xml:id="seq-general-term">
+    <statement>
+      <p>
+        Find a formula for the general term <m>a_n</m> of the sequence below, starting with <m>n = 1</m>.
+        <md>-\frac{3}{4},\ \frac{4}{8},\ -\frac{5}{16},\ \frac{6}{32},\ \ldots</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 2, #10 -->
+  <exercise xml:id="seq-increasing-bounded">
+    <introduction>
+      <p>
+        Consider the sequences
+        <ol marker="i.">
+          <li><m>a_n = \dfrac{1}{2n + 3}</m></li>
+          <li><m>a_n = \arctan(\ln n)</m></li>
+        </ol>
+        Choose all that apply.
+      </p>
+    </introduction>
+    <task>
+      <statement><p>Which sequences are increasing?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Which sequences are bounded?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 2, #11a -->
+  <exercise xml:id="seq-factorial-ratio">
+    <statement>
+      <p>
+        Using limit notation, determine whether the sequence converges or diverges.
+        <md>a_n = \frac{(n - 1)!}{n!}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 2, #11b -->
+  <exercise xml:id="seq-log-denominator">
+    <statement>
+      <p>
+        Using limit notation, determine whether the sequence converges or diverges.
+        <md>a_n = \frac{2n + 1}{\ln n}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #5 -->
+  <exercise xml:id="seq-factorial-odd">
+    <statement>
+      <p>
+        Determine whether the sequence converges or diverges. If it converges, find its limit.
+        <md>\left\{ \frac{(2n - 1)!}{(2n + 1)!} \right\}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 3, #1 -->
+  <exercise xml:id="seq-rational">
+    <introduction>
+      <p>
+        Consider the sequence <m>a_n = \dfrac{3n + 2}{1 + 2n}</m>.
+      </p>
+    </introduction>
+    <task>
+      <statement><p>Find <m>\displaystyle\lim_{n \to \infty} a_n</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Does the sequence converge?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+</section>

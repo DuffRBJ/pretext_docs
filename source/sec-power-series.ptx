@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-power-series">
+  <title>Power Series and Taylor Series</title>
+
+  <!-- Source: Exam 4, #1 -->
+  <exercise xml:id="ps-interval-1">
+    <statement>
+      <p>
+        Find the radius of convergence and the interval of convergence for the power series.
+        <md>\sum_{n=1}^{\infty} (-1)^n \frac{(x - 1)^n}{n\,2^n}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #10 -->
+  <exercise xml:id="ps-interval-2">
+    <statement>
+      <p>
+        Find the radius of convergence and the interval of convergence for the power series.
+        <md>\sum_{n=1}^{\infty} \frac{(x - 3)^n}{n \cdot 2^n}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 4, #2 -->
+  <exercise xml:id="ps-representation">
+    <statement>
+      <p>
+        Find a power series representation for the function and determine the radius of convergence. Simplify your answer.
+        <md>f(x) = \frac{1}{3 + 9x^2}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 4, #3 -->
+  <exercise xml:id="ps-exponential">
+    <introduction>
+      <p>Let <md>f(x) = \sum_{n=0}^{\infty} \frac{x^n}{n!}</md>.</p>
+    </introduction>
+    <task>
+      <statement><p>Using the Ratio Test, find the radius of convergence for <m>f(x)</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Find the derivative <m>f'(x)</m> of the power series for <m>f(x)</m>. Simplify your answer.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>True or false: <m>f(x) = f'(x)</m>. Whichever you choose, explain why.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Identify the function <m>f</m>: the series above is a power series representation of which familiar function?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 4, #4 -->
+  <exercise xml:id="ps-integral">
+    <statement>
+      <p>
+        Evaluate the indefinite integral using a power series.
+        <md>\int \frac{e^{x^2}}{x}\dx</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 4, #5a -->
+  <exercise xml:id="ps-sum-cos">
+    <statement>
+      <p>
+        Find the sum of the series. Simplify your answer.
+        <md>\sum_{n=0}^{\infty} (-1)^n \frac{(\pi/3)^{2n}}{(2n)!}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 4, #5b -->
+  <exercise xml:id="ps-sum-arctan">
+    <statement>
+      <p>
+        Find the sum of the series. Simplify your answer.
+        <md>\sum_{n=0}^{\infty} (-1)^n \frac{\left(1/\sqrt{3}\right)^{2n+1}}{2n + 1}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 4, #6 -->
+  <exercise xml:id="ps-taylor-sin">
+    <statement>
+      <p>
+        Fill in the table below, then use it to find the third-degree Taylor polynomial <m>T_3(x)</m>
+        for the function <m>f(x) = \sin x</m> at <m>a = \pi/6</m>. Simplify the values in the last column.
+      </p>
+      <tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+        <col width="10%"/>
+        <col width="35%"/>
+        <col width="35%"/>
+        <row header="yes" bottom="minor">
+          <cell><m>n</m></cell>
+          <cell><m>f^{(n)}(x)</m></cell>
+          <cell><m>f^{(n)}(\pi/6)</m></cell>
+        </row>
+        <row bottom="minor"><cell>0</cell><cell/><cell/></row>
+        <row bottom="minor"><cell>1</cell><cell/><cell/></row>
+        <row bottom="minor"><cell>2</cell><cell/><cell/></row>
+        <row bottom="minor"><cell>3</cell><cell/><cell/></row>
+      </tabular>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #11 -->
+  <exercise xml:id="ps-maclaurin-cos">
+    <task>
+      <statement><p>State the Maclaurin series for <m>\cos x</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Use a Maclaurin series to find the sum. Simplify your answer.
+          <md>\sum_{n=0}^{\infty} \frac{(-1)^n \pi^{2n}}{(2n)!}</md>
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>Use part (a) to find a Maclaurin series for <m>f(x) = x^2 \cos\left(2\sqrt{x}\right)</m>. Simplify your answer.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+</section>

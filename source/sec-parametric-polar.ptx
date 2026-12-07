@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-parametric-polar">
+  <title>Parametric Equations, Polar Coordinates, and Conics</title>
+
+  <!-- Source: Exam 4, #7 -->
+  <exercise xml:id="pol-cartesian-to-polar">
+    <statement>
+      <p>Convert the Cartesian point <m>(-2, 2)</m> to polar coordinates.</p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 4, #8 -->
+  <exercise xml:id="pol-polar-point">
+    <introduction>
+      <p>Consider the polar point <m>\left(4, -\frac{\pi}{6}\right)</m>.</p>
+    </introduction>
+    <task>
+      <statement><p>Plot the polar point.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Convert the polar point to Cartesian coordinates.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Find polar coordinates <m>(r, \theta)</m> of the same point with <m>r \gt 0</m> and <m>0 \le \theta \lt 2\pi</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Find polar coordinates <m>(r, \theta)</m> of the same point with <m>r \lt 0</m> and <m>0 \le \theta \lt 2\pi</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 4, #9 -->
+  <exercise xml:id="pol-circle">
+    <introduction>
+      <p>Consider the polar equation <m>r = 3\cos\theta</m>.</p>
+    </introduction>
+    <task>
+      <statement><p>Convert the polar equation to Cartesian form.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Sketch the curve. Label at least one point on the graph.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Identify the shape.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 4, #10 -->
+  <exercise xml:id="pol-rose-cos">
+    <introduction>
+      <p>Consider the rose curve <m>r = 3\cos 2\theta</m>.</p>
+    </introduction>
+    <task>
+      <statement><p>How many petals does the rose have?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Sketch the rose curve. Label the polar coordinates of the tip of the first petal.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Final, #12 -->
+  <exercise xml:id="pol-slope">
+    <statement>
+      <p>
+        Given the polar equation <m>r = \theta^2</m>, find the slope <m>m = \dfrac{dy}{dx}</m> of the tangent line at <m>\theta = \pi</m>.
+      </p>
+    </statement>
+    <hint>
+      <p>Use <m>x = r\cos\theta</m> and <m>y = r\sin\theta</m> to first convert the polar equation to a pair of parametric equations.</p>
+    </hint>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #13 -->
+  <exercise xml:id="pol-rose-sin">
+    <introduction>
+      <p>Consider the polar curve <m>r = \sin(2\theta)</m>.</p>
+    </introduction>
+    <task>
+      <statement>
+        <p>Which of the following is the graph of the polar curve <m>r = \sin(2\theta)</m>?</p>
+        <sidebyside widths="24% 24% 24% 24%" margins="0%" valign="bottom">
+          <stack>
+            <image source="images/polar-choice-i">
+              <shortdescription>Two-lobed curve with lobes along the x-axis reaching (1, 0) and (-1, 0), with a dot at (-1, 0).</shortdescription>
+            </image>
+            <p>(i)</p>
+          </stack>
+          <stack>
+            <image source="images/polar-choice-ii">
+              <shortdescription>Two-lobed curve with lobes in the first and third quadrants, with a dot at the tip of the first-quadrant lobe.</shortdescription>
+            </image>
+            <p>(ii)</p>
+          </stack>
+          <stack>
+            <image source="images/polar-choice-iii">
+              <shortdescription>Four-petal rose with petals along the positive and negative x- and y-axes, with a dot at (-1, 0).</shortdescription>
+            </image>
+            <p>(iii)</p>
+          </stack>
+          <stack>
+            <image source="images/polar-choice-iv">
+              <shortdescription>Four-petal rose with one petal in each quadrant, with a dot at the tip of the first-quadrant petal.</shortdescription>
+            </image>
+            <p>(iv)</p>
+          </stack>
+        </sidebyside>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>For the graph you chose in part (a), give the polar coordinates of the petal tip marked with the solid circle.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Find the area of the region enclosed by one petal. Evaluate the integral, using the area formula
+          <m>\displaystyle A = \int \frac{1}{2} r^2\dtheta</m>.
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>Set up the integral for the arc length of <m>r = \sin(2\theta)</m> for <m>0 \le \theta \le \pi</m>. Do not integrate.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 4, #11 -->
+  <exercise xml:id="par-curve-1">
+    <introduction>
+      <p>Use the parametric equations <md>x = 1 - t^2, \quad y = t - 1, \quad -1 \le t \le 2</md> to answer all parts.</p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          Sketch the curve. Indicate with an arrow the direction in which the curve is traced as <m>t</m> increases.
+          Label the initial point and the terminal point on the graph.
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Eliminate the parameter to find a Cartesian equation of the curve.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Find <m>\dfrac{dx}{dt}</m> and <m>\dfrac{dy}{dt}</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Set up the integral for the arc length of the curve. Do not integrate.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Find <m>\dfrac{dy}{dx}</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Find the point <m>(x, y)</m> where the curve has a vertical tangent.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Write the equation of the tangent line when <m>t = 1/2</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Final, #14 -->
+  <exercise xml:id="par-curve-2">
+    <introduction>
+      <p>Below is the graph of the parametric curve <md>x = t^2 + t, \quad y = t^2 - t, \quad -2 \le t \le 2</md>.</p>
+      <image source="images/parametric-curve" width="45%">
+        <shortdescription>A curve that starts at (2, 6), comes down to near the origin, dips slightly below the x-axis, and ends at (6, 2).</shortdescription>
+      </image>
+    </introduction>
+    <task>
+      <statement><p>Indicate the direction in which the curve is traced as <m>t</m> increases.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Find <m>\dfrac{dy}{dx}</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Find an equation for the line tangent to this curve at the point <m>(0, 0)</m>.
+          (You will need to find the value of <m>t</m> that gives this point.)
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Final, #15 -->
+  <exercise xml:id="con-matching">
+    <statement>
+      <p>
+        Match each equation with the correct curve: circle, ellipse, hyperbola, or parabola.
+        A curve may match more than one equation.
+        <ol marker="(a)">
+          <li><m>6y^2 + x - 36y + 55 = 0</m></li>
+          <li><m>4x^2 + 8x + 4y^2 - 16y - 20 = 0</m></li>
+          <li><m>3x^2 - 6x - y^2 - 6 = 0</m></li>
+          <li><m>2x^2 + 5y^2 + 10y - 5 = 0</m></li>
+          <li><m>r = -2\sin\theta</m></li>
+          <li><m>x = \sin t,\ y = \cos t</m></li>
+        </ol>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+</section>

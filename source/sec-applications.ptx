@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-applications">
+  <title>Applications of Integration</title>
+
+  <!-- Source: Exam 2, #1 -->
+  <exercise xml:id="app-area-sine">
+    <introduction>
+      <p>
+        Consider the region bounded by the curves <m>y = 2\sin x</m>, <m>y = 1</m>, <m>x = 0</m>, and <m>x = \pi/2</m>.
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          On the interval <m>0 \le x \le \pi/2</m>, the curves <m>y = 2\sin x</m> and <m>y = 1</m> intersect once.
+          Find this point of intersection.
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Sketch and shade the region, and draw the representative rectangle(s).
+          Set up the integral(s) for the area of the region. Do not integrate.
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 2, #2 -->
+  <exercise xml:id="app-area-cube-root">
+    <introduction>
+      <p>
+        Consider the region bounded by the curves <m>y = \sqrt[3]{x}</m>, <m>y = 2</m>, and <m>x = 0</m>, shown below.
+      </p>
+      <image source="images/region-cuberoot.png" width="40%">
+        <shortdescription>The shaded region between the y-axis, the line y = 2, and the curve y equals the cube root of x, for x from 0 to 8.</shortdescription>
+      </image>
+    </introduction>
+    <task>
+      <statement>
+        <p>Set up an integral using a vertical representative rectangle that gives the area of the region. Do not integrate.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>Set up an integral using a horizontal representative rectangle that gives the area of the region. Do not integrate.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>Find the area of the region by evaluating your integral from either part (a) or part (b).</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 2, #3 -->
+  <exercise xml:id="app-volume-sqrt">
+    <introduction>
+      <p>
+        Use the region bounded by the curves <m>y = \sqrt{x}</m>, <m>y = 0</m>, and <m>x = 4</m> to find the following volumes.
+        For each one, make a sketch showing the representative rectangle and an arrow showing the rotation.
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>Rotate the region about the line <m>x = -1</m>. Set up the integral for the volume using the disk/washer method. Do not integrate.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>Rotate the region about the line <m>x = -1</m>. Set up the integral for the volume using the shell method. Do not integrate.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 2, #4 -->
+  <exercise xml:id="app-volume-two-regions">
+    <introduction>
+      <p>
+        The box bounded by <m>y = 0</m>, <m>y = 2\pi</m>, <m>x = 0</m>, and <m>x = \pi</m> is split into two regions,
+        <m>R_1</m> and <m>R_2</m>, by the curve <m>y = 2x + \sin x</m>, as shown below.
+        Set up the integral for the volume of the solid created by rotating the indicated region about the given axis. Do not integrate.
+      </p>
+      <image source="images/regions-r1-r2" width="35%">
+        <shortdescription>A box from x = 0 to pi and y = 0 to 2 pi, split by an increasing curve from the origin to the corner (pi, 2 pi). R1 is the upper-left region above the curve; R2 is the lower-right region below it.</shortdescription>
+      </image>
+    </introduction>
+    <task>
+      <statement><p><m>R_1</m> about the <m>x</m>-axis.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p><m>R_2</m> about the <m>y</m>-axis.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Final, #6 -->
+  <exercise xml:id="app-area-volume-parabola-line">
+    <introduction>
+      <p>
+        Consider the region in the first quadrant bounded by the graphs of <m>y = x^2</m> and <m>y = 2x</m>.
+      </p>
+    </introduction>
+    <task>
+      <statement><p>Sketch and shade the region.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>Set up an integral that gives the area of the region. Include a representative rectangle in your sketch. Do not integrate.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Rotate the region about the <m>y</m>-axis. Using the shell method, set up the integral that gives the volume.
+          Show a sketch with a representative rectangle. Do not integrate.
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Rotate the region about the line <m>x = 3</m>. Using the washer method, set up the integral that gives the volume.
+          Show a sketch with a representative rectangle. Do not integrate.
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 2, #5 -->
+  <exercise xml:id="app-average-value">
+    <statement>
+      <p>
+        Find the average value of the function <m>f(x) = x^2 \ln x</m> over the interval <m>[1, 3]</m>.
+        Simplify your answer.
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 2, #6 -->
+  <exercise xml:id="app-arc-length">
+    <statement>
+      <p>
+        Find the arc length of the curve <m>y = \ln(\cos x)</m> from <m>x = 0</m> to <m>x = \pi/4</m>.
+        Simplify your answer.
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 2, #7 -->
+  <exercise xml:id="app-work-spring-1">
+    <statement>
+      <p>
+        Suppose that 3 J of work is needed to stretch a spring 1 m beyond its natural length.
+        How much work is needed to stretch the spring from its natural length to 2 m beyond its natural length?
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #7 -->
+  <exercise xml:id="app-work-spring-2">
+    <statement>
+      <p>
+        A force <m>F</m> of 10 lb is required to hold a spring stretched 4 in. beyond its natural length.
+        How much work <m>W</m> is done in stretching it from its natural length to 6 in. beyond its natural length?
+        (Work is measured in ft-lb, so first convert inches to feet.)
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+</section>

@@ -1,16 +1,14 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <publication>
-    <!-- directories are relative to the main source PreTeXt file -->
-    <source>
-        <directories external="../assets" generated="../generated-assets"/>
-    </source>
-
-    <common>
-        <!-- When writing an article for a specific journal, you can   -->
-        <!-- specify the name of the journal to get appropriate latex. -->
-        <!-- See the guide for a list of valid names:
-          https://pretextbook.org/doc/guide/html/appendix-journals.html#appendix-journals -->
-
-        <!--<journal name="ams" /> -->
-    </common>
+  <common>
+    <!-- One page per topic section -->
+    <chunking level="1" />
+    <tableofcontents level="1" />
+    <!-- Statements and hints shown; solutions are collapsible -->
+    <exercise-inline statement="yes" hint="yes" answer="yes" solution="yes" />
+  </common>
+  <html>
+    <!-- Show problem statements in full; solutions stay collapsible -->
+    <knowl exercise-inline="no" />
+  </html>
 </publication>

@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-series">
+  <title>Infinite Series</title>
+
+  <!-- Source: Exam 3, #2 -->
+  <exercise xml:id="ser-divergence-test">
+    <introduction>
+      <p>Consider the series <md>\sum_{n=1}^{\infty} \frac{3n + 2}{1 + 2n}</md>.</p>
+    </introduction>
+    <task>
+      <statement><p>Does the series converge?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>What test did you use?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 3, #3 -->
+  <exercise xml:id="ser-root-test">
+    <introduction>
+      <p>Consider the series <md>\sum_{n=1}^{\infty} \left( \frac{3n + 2}{1 + 2n} \right)^n</md>.</p>
+    </introduction>
+    <task>
+      <statement><p>Does the series converge?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>What test did you use?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 3, #4 -->
+  <exercise xml:id="ser-direct-comparison-choice">
+    <task>
+      <statement>
+        <p>
+          Which series could be used with the Direct Comparison Test for <m>\displaystyle\sum_{n=1}^{\infty} \frac{1}{n + 3^n}</m>?
+          <ol marker="(a)">
+            <li><m>\displaystyle\sum_{n=1}^{\infty} \frac{1}{n}</m></li>
+            <li><m>\displaystyle\sum_{n=1}^{\infty} \frac{1}{3^n}</m></li>
+          </ol>
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Show the comparison and determine whether <m>\displaystyle\sum_{n=1}^{\infty} \frac{1}{n + 3^n}</m> converges or diverges.
+          Make sure to show how the test applies.
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 3, #5 -->
+  <exercise xml:id="ser-ratio-inconclusive">
+    <task>
+      <statement>
+        <p>
+          For which series would the Ratio Test be inconclusive?
+          <ol marker="(a)">
+            <li><m>\displaystyle\sum_{n=1}^{\infty} \frac{1}{(n + 2)!}</m></li>
+            <li><m>\displaystyle\sum_{n=1}^{\infty} \frac{3^{n+1}}{n!\,2^n}</m></li>
+            <li><m>\displaystyle\sum_{n=1}^{\infty} \frac{3n^2 + 4n}{n^3 + n^2}</m></li>
+          </ol>
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>What test could be used for the series you chose above?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 3, #6 -->
+  <exercise xml:id="ser-reindex">
+    <statement>
+      <p>
+        Which two series are the same?
+        <ol marker="(a)">
+          <li><m>\displaystyle\sum_{n=2}^{\infty} \frac{(-1)^n}{(n - 1)\,2^{n-1}}</m></li>
+          <li><m>\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n\,2^n}</m></li>
+          <li><m>\displaystyle\sum_{n=0}^{\infty} \frac{(-1)^{n+1}}{(n + 1)\,2^n}</m></li>
+        </ol>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 3, #7 -->
+  <exercise xml:id="ser-ln-n-over-n">
+    <introduction>
+      <p>
+        The Integral Test can be used to determine whether the series <m>\displaystyle\sum_{n=1}^{\infty} \frac{\ln n}{n}</m> converges or diverges.
+        However, a simpler test is the Direct Comparison Test.
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>Give a helpful comparison for <m>\dfrac{\ln n}{n}</m> that can be used with the Direct Comparison Test.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Is your comparison series convergent or divergent?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Does the series <m>\displaystyle\sum_{n=1}^{\infty} \frac{\ln n}{n}</m> converge or diverge?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 3, #8a -->
+  <exercise xml:id="ser-geometric-1">
+    <statement>
+      <p>
+        Determine whether the series converges or diverges. Justify your answer by stating the test used and showing how the test applies.
+        If the series converges, find the sum and simplify.
+        <md>\sum_{n=1}^{\infty} \frac{3}{(-5)^{n-1}}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 3, #8b -->
+  <exercise xml:id="ser-geometric-2">
+    <statement>
+      <p>
+        Determine whether the series converges or diverges. Justify your answer by stating the test used and showing how the test applies.
+        If the series converges, find the sum and simplify.
+        <md>\sum_{n=1}^{\infty} \frac{3^n + 4^n}{\pi^n}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #8 -->
+  <exercise xml:id="ser-geometric-3">
+    <statement>
+      <p>
+        Find the sum of the series.
+        <md>\sum_{n=0}^{\infty} \left( \frac{1}{3} \right)^n</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 3, #9 -->
+  <exercise xml:id="ser-telescoping">
+    <introduction>
+      <p>
+        Determine whether the series is convergent or divergent.
+        <md>\sum_{n=1}^{\infty} \left( \frac{1}{\sqrt{n}} - \frac{1}{\sqrt{n + 2}} \right)</md>
+      </p>
+    </introduction>
+    <task>
+      <statement><p>Write the <m>n</m>th partial sum, <m>s_n</m>, and simplify.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Find <m>\displaystyle\lim_{n \to \infty} s_n</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement><p>Does the series converge or diverge?</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 3, #10a -->
+  <exercise xml:id="ser-ratio-test">
+    <statement>
+      <p>
+        Determine whether the series converges or diverges. Justify your answer by stating the test used and showing how the test applies.
+        <md>\sum_{n=1}^{\infty} \frac{e^n}{n!}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 3, #10b -->
+  <exercise xml:id="ser-limit-comparison">
+    <statement>
+      <p>
+        Determine whether the series converges or diverges. Justify your answer by stating the test used and showing how the test applies.
+        <md>\sum_{n=1}^{\infty} \frac{100 + \sqrt{n}}{4n^2 - 6n + 1}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #9a -->
+  <exercise xml:id="ser-comparison-quadratic">
+    <statement>
+      <p>
+        Determine whether the series converges or diverges. Clearly identify the test used and justify your answer.
+        <md>\sum_{n=2}^{\infty} \frac{1}{3n^2 + 2n + 1}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #9b -->
+  <exercise xml:id="ser-divergence-quadratic">
+    <statement>
+      <p>
+        Determine whether the series converges or diverges. Clearly identify the test used and justify your answer.
+        <md>\sum_{n=1}^{\infty} \frac{n^2 + 1}{2n^2 + 1}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 3, #11 -->
+  <exercise xml:id="ser-alternating-sqrt">
+    <statement>
+      <p>
+        Determine whether the series converges absolutely, converges conditionally, or diverges.
+        Justify your answer by stating the test used and showing how the test applies.
+        <md>\sum_{n=2}^{\infty} \frac{(-1)^n}{\sqrt{n - 1}}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 3, #12 -->
+  <exercise xml:id="ser-alternating-error">
+    <statement>
+      <p>
+        Suppose we approximate the series <m>\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^n}{n!}</m> using the first 4 terms.
+        What is the maximum error? Leave your answer as a simplified fraction.
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 3, #13 -->
+  <exercise xml:id="ser-cos-n-pi">
+    <introduction>
+      <p>Consider the series <md>\sum_{n=1}^{\infty} \frac{\cos(n\pi)}{n^2}</md>.</p>
+    </introduction>
+    <task>
+      <statement><p>Write out the first four terms and decide how to simplify <m>\cos(n\pi)</m>.</p></statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Determine whether the series converges conditionally, converges absolutely, or diverges.
+          Justify your answer by stating the test used and showing how the test applies.
+        </p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+  <!-- Source: Exam 3, #14 -->
+  <exercise xml:id="ser-integral-test">
+    <task>
+      <statement>
+        <p>State the three conditions for the Integral Test that the real-valued function <m>y = \dfrac{1}{1 + x^2}</m> satisfies.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>Find the derivative, state which condition from part (a) it shows, and explain why.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+    <task>
+      <statement>
+        <p>Use the Integral Test to determine whether the series <m>\displaystyle\sum_{n=1}^{\infty} \frac{1}{1 + n^2}</m> is convergent or divergent.</p>
+      </statement>
+      <solution><p>Solution to be added.</p></solution>
+    </task>
+  </exercise>
+
+</section>

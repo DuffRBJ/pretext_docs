@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-limits-improper">
+  <title>L'Hospital's Rule and Improper Integrals</title>
+
+  <!-- Source: Exam 1, #11a -->
+  <exercise xml:id="lim-lhospital-1">
+    <statement>
+      <p>
+        Find the limit. Use L'Hospital's Rule where appropriate.
+        <md>\lim_{x \to \infty} \frac{e^x - x - 1}{x^2}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 1, #11b -->
+  <exercise xml:id="lim-lhospital-2">
+    <statement>
+      <p>
+        Find the limit. Use L'Hospital's Rule where appropriate.
+        <md>\lim_{x \to \infty} x \tan\left(\frac{1}{x}\right)</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #3 -->
+  <exercise xml:id="lim-lhospital-3">
+    <statement>
+      <p>
+        Evaluate the limit.
+        <md>\lim_{x \to 0} \frac{x - \sin x}{2x^3}</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Exam 1, #12 -->
+  <exercise xml:id="imp-integral-1">
+    <statement>
+      <p>
+        Determine whether the improper integral converges or diverges, and justify your answer.
+        If it converges, find its value. Show all steps, using correct notation.
+        <md>\int_1^\infty \frac{1}{(x + 1)^2}\dx</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #4 -->
+  <exercise xml:id="imp-integral-2">
+    <statement>
+      <p>
+        Determine whether the improper integral converges or diverges, and justify your answer.
+        If it converges, find its value. Show all steps, using correct notation.
+        <md>\int_0^\infty \frac{1}{1 + x^2}\dx</md>
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+  <!-- Source: Final, #16b -->
+  <exercise xml:id="imp-tf-arcsin">
+    <statement>
+      <p>
+        True or false?
+        <m>\displaystyle\int_0^1 \frac{1}{\sqrt{1 - x^2}}\dx</m>
+        is a convergent improper integral.
+      </p>
+    </statement>
+    <solution><p>Solution to be added.</p></solution>
+  </exercise>
+
+</section>

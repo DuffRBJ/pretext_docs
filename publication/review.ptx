@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Used only for the review PDF: hides the solution placeholders. -->
+<publication>
+  <common>
+    <exercise-inline statement="yes" hint="yes" answer="no" solution="no" />
+  </common>
+</publication>
